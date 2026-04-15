@@ -1,6 +1,6 @@
 # Icepick Directory Buster
 
-Named after Intrusion Countermeasures Electronics (ICE), a layer of net security in the Cyberpunk 2077 universe, Icepick breaks layers of security through sheer forse. Icepick is a directory busting tool that leverages threading to provide fast enumeration. It can read wordlists from a file or standard input.
+Named after Intrusion Countermeasures Electronics (ICE), a layer of net security in the Cyberpunk 2077 universe, Icepick breaks layers of security through sheer force. Icepick is a directory busting tool that leverages threading to provide fast enumeration. It can read wordlists from a file or standard input.
 
 **Setup:** Icepick requires the `requests` Python library. To install it, run: `python -m pip install requests`
 
